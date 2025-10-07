@@ -78,7 +78,7 @@
 // var findingFirstIndexOfLetterI;
 
 // for (let i = 0; i < input.length; i++) {
-    
+
 //     if (input[i] == checkLetter) {
 //         findingFirstIndexOfLetterI = i;
 //         break;
@@ -174,7 +174,7 @@
 // var userInput = "javascript";
 
 // for (let i = 1; i < userInput.length; i++) {
-    
+
 //     var total;
 //     // var firstLetter = userInput[0].toUpperCase();
 //     total += userInput[i];
@@ -210,7 +210,7 @@
 // var isOK = true;
 
 // for (let i = 0; i < userInput.length; i++) {
-    
+
 //     if (userInput[i] === "@" || userInput[i] === "," || userInput[i] === "." || userInput[i] === "!") {
 //         alert("Please enter valid username");
 //         isOK = false;
@@ -226,28 +226,28 @@
 
 
 
-    // Q14. You have an array
-    // A = [cake”, “apple pie”, “cookie”, “chips”, “patties”]
-    // Write a program to enable “search by user input” in an array. After searching, prompt the user whether the given item is found in the list or not.
-    // Note: Perform case insensitive search. Whether the user enters cookie, Cookie, COOKIE or coOkIE, program should inform about its availability. Example:
+// Q14. You have an array
+// A = [cake”, “apple pie”, “cookie”, “chips”, “patties”]
+// Write a program to enable “search by user input” in an array. After searching, prompt the user whether the given item is found in the list or not.
+// Note: Perform case insensitive search. Whether the user enters cookie, Cookie, COOKIE or coOkIE, program should inform about its availability. Example:
 
-    // Answer
-    // var userInput = prompt("Welcome to ABC Bakery. What do you want to order sir/ma'am?").trim().toLowerCase();
-    // var items = ["cake", "apple pie", "cookie", "chips", "patties"];
-    // var isFound = false;
+// Answer
+// var userInput = prompt("Welcome to ABC Bakery. What do you want to order sir/ma'am?").trim().toLowerCase();
+// var items = ["cake", "apple pie", "cookie", "chips", "patties"];
+// var isFound = false;
 
-    // for (let i = 0; i < items.length; i++) {
+// for (let i = 0; i < items.length; i++) {
 
-    //     if (userInput === items[i]){
-    //         document.write(userInput + " is <b>available</b> at index " + i + " in our bakery");
-    //         isFound = true;
-    //         break;
-    //     }
-    // }
+//     if (userInput === items[i]){
+//         document.write(userInput + " is <b>available</b> at index " + i + " in our bakery");
+//         isFound = true;
+//         break;
+//     }
+// }
 
-    // if (!isFound) {
-    //     document.write("We are sorry. " + userInput + " is <b>not available</b> in our bakery");
-    // }
+// if (!isFound) {
+//     document.write("We are sorry. " + userInput + " is <b>not available</b> in our bakery");
+// }
 
 
 
@@ -262,18 +262,44 @@
 // For character codes of a-z, A-Z & 0-9, refer to ASCII table at the end of this document.
 
 // Answer
-var userInput = prompt("Create Password: \nwith number, letter and atleast 6 characters long").trim();
+// var userInput = prompt("Create Password: \nwith number, letter and atleast 6 characters long").trim();
+// var hasLetter = false;
+// var hasNum = false;
 
-for (let i = 0; i < userInput.length; i++) {
-    
-    if (userInput.charCodeAt(0) >= 48 && userInput.charCodeAt(0) <= 57) {
-        document.write("Enter Password");
-    } else {
-        document.write("Please Enter Password");
-    }
-}
 
-// var char = "0";
-// if (char.charCodeAt(0) >= 48 && char.charCodeAt(0) <= 57) {
-//         document.write("We are sorry. is <b>not available</b> in our bakery");
+// if (userInput.length < 6) {
+//     document.write("Please Enter Atleast 6 character");
+// } else if (userInput.charCodeAt(0) >= 48 && userInput.charCodeAt(0) <= 57) {
+//     document.write("Please do not enter number in the start  <br />");
+// } else {
+
+//     for (let i = 0; i < userInput.length; i++) {
+//         var easy = userInput.charCodeAt(i);
+
+//         if ((easy >= 65 && easy <= 90) || (easy >= 97 && easy <= 122)) {
+//             hasLetter = true;
+//         }
+
+//         if (easy >= 48 && easy <= 57) {
+//             hasNum = true;
+//         }
+
+//         if (hasLetter && hasNum) {
+//             break;
+//         }
+//     }
+
+//     if (hasLetter && hasNum) {
+//         document.write("Valid Password");
+//     } else if (!hasLetter) {
+//         document.write("Password should include letters  <br/>");
+//     } else if (!hasNum) {
+//         document.write("Password should include numbers  <br/>");
+//     }
 // }
+
+
+
+
+
+// Q
